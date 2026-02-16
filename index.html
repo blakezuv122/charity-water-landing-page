@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>charity: water | College Movement</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<header class="header">
+  <nav class="nav">
+    <a href="#top" class="logo">
+      <img src="img/water-can-transparent.png" alt="charity water logo" class="logo-img">
+      <span class="logo-text">charity: water</span>
+    </a>
+
+    <button class="menu-btn" id="menuBtn">☰</button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#why">Why It Matters</a></li>
+      <li><a href="#stories">Stories</a></li>
+      <li><a href="#donate" class="nav-cta">Donate</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="container hero-grid">
+
+    <div class="hero-text">
+      <h1>Be the Generation That Ends the Water Crisis.</h1>
+      <p class="subheadline">
+        Join a global movement bringing clean, safe water to communities in need — and track the real impact of your donation.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#donate" class="btn btn-yellow">Donate Now</a>
+        <a href="#why" class="btn btn-outline">Learn More</a>
+      </div>
+
+      <p class="micro">100% of public donations fund clean water projects.</p>
+    </div>
+
+    <div class="hero-img">
+      <img src="img/hero.jpg" alt="Children celebrating clean water">
+    </div>
+
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="section" id="why">
+  <div class="container two-col">
+    <div>
+      <h2>Why Clean Water Changes Everything</h2>
+      <p>
+        When water is clean and close to home, everything changes. Children stay healthier, families gain time, and communities grow stronger.
+      </p>
+
+      <ul class="bullets">
+        <li>More time for school and work</li>
+        <li>Improved health and safety</li>
+        <li>Lasting community growth</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <img src="img/pour.jpg" alt="Clean water pouring into yellow container">
+    </div>
+  </div>
+</section>
+
+<!-- STORIES -->
+<section class="section" id="stories">
+  <div class="container">
+    <h2 class="center">Real Change. Real Stories.</h2>
+    <p class="center small">Clean water brings health, time, and opportunity.</p>
+
+    <div class="quotes">
+      <div class="quote">
+        “Because of clean water, my children are healthier and can stay in school. We no longer spend hours walking to collect water.”
+        <footer>— Community Member</footer>
+      </div>
+
+      <div class="quote">
+        “This project changed our village. We now have more time to work, learn, and build a stronger future.”
+        <footer>— Local Leader</footer>
+      </div>
+
+      <div class="quote">
+        “Seeing clean water flow for the first time was something I will never forget.”
+        <footer>— Resident</footer>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DONATE -->
+<section class="cta" id="donate">
+  <div class="container">
+    <h2>Ready to Make an Impact?</h2>
+    <p>Join students creating real change. Give today and help fund clean water solutions.</p>
+
+    <div class="donate-box">
+      <select>
+        <option>$10</option>
+        <option>$25</option>
+        <option>$50</option>
+        <option>$100</option>
+      </select>
+      <button class="btn btn-black">Donate</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="footer-brand">
+        <img src="img/water-can-transparent.png" class="logo-img" alt="logo">
+        <strong>charity: water</strong>
+      </div>
+      <p class="small">Student marketing project inspired by charity: water.</p>
+    </div>
+
+    <div>
+      <h4>Menu</h4>
+      <ul>
+        <li><a href="#why">Why It Matters</a></li>
+        <li><a href="#stories">Stories</a></li>
+        <li><a href="#donate">Donate</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Student Project</p>
+  </div>
+</footer>
+
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+  navLinks.classList.toggle("open");
+});
+</script>
+
+</body>
+</html>
